@@ -56,6 +56,7 @@
     const start = () => {
       if (reduceMotion) return;
       stop();
+      if (slider.matches(':hover, :focus-within')) return;
       timer = setInterval(() => show(current + 1), 7000);
     };
 
@@ -76,7 +77,7 @@
     slider.addEventListener('mouseenter', stop);
     slider.addEventListener('mouseleave', start);
     slider.addEventListener('focusin', stop);
-    slider.addEventListener('focusout', start);
+    slider.addEventListener('focusout', () => setTimeout(start, 0));
     start();
   }
 
@@ -89,10 +90,10 @@
 
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      const valid = EMAIL_RE.test(email.value.trim());
+      const valid = email.validity.valid && EMAIL_RE.test(email.value.trim());
       message.hidden = false;
       message.classList.toggle('is-error', !valid);
-      message.textContent = valid ? 'Thank you! You are subscribed.' : 'Please enter a valid e-mail.';
+      message.textContent = valid ? 'Valid e-mail. Demo only.' : 'Please enter a valid e-mail.';
       email.setAttribute('aria-invalid', String(!valid));
       if (valid) form.reset();
     });
