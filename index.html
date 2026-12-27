@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Shop — Enjoy Your Life With Coffee</title>
+  <meta name="description" content="Coffee Shop: fresh coffee, cozy place and a short break that boosts your mood. Cappuccino, Espresso, Moca, Latte and Americano — every day 11.30am–7pm.">
+  <meta name="theme-color" content="#240c03">
+  <link rel="icon" href="assets/icons/bean.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/BodoniModa-var.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/img/hero.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to content</a>
+  <div class="intro" id="home">
+    <div class="intro__top">
+      <div class="intro__bg">
+        <img class="intro__img" src="assets/img/hero.webp" width="2880" height="1658" alt="" fetchpriority="high">
+      </div>
+      <header class="header">
+        <div class="container header__inner">
+          <a class="logo" href="#home" aria-label="Coffee Shop — home">Coffee Shop</a>
+
+          <nav class="nav" id="nav" aria-label="Main navigation">
+            <ul class="nav__list">
+              <li class="nav__item"><a class="nav__link" href="#home">Home</a></li>
+              <li class="nav__item"><a class="nav__link" href="#about">About Us</a></li>
+              <li class="nav__item"><a class="nav__link" href="#menu">Menu</a></li>
+              <li class="nav__item"><a class="nav__link" href="#specials">Our Specials</a></li>
+            </ul>
+          </nav>
+
+          <div class="header__actions">
+            <a class="btn btn--outline" href="404.html">Sign In</a>
+            <a class="btn btn--primary" href="404.html">Sign Up</a>
+          </div>
+
+          <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+            <span class="burger__line"></span>
+            <span class="burger__line"></span>
+            <span class="burger__line"></span>
+          </button>
+        </div>
+      </header>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container">
+          <h1 class="hero__title" id="hero-title">Enjoy Your Life With Coffee</h1>
+          <p class="hero__text">Boost your productivity and build your mood with a short break in the most comfortable place. Boost your productivity and build your mood with a short.</p>
+          <a class="btn btn--primary btn--lg hero__btn" href="#menu">Explore more</a>
+        </div>
+      </section>
+    </div>
+    <div class="ticker">
+      <div class="ticker__viewport">
+        <div class="ticker__track">
+          <ul class="ticker__list" aria-label="Coffee types">
+            <li class="ticker__bean" aria-hidden="true"></li>
+            <li class="ticker__word">Cappuccino</li>
+            <li class="ticker__bean" aria-hidden="true"></li>
+            <li class="ticker__word">Expresso</li>
+            <li class="ticker__bean" aria-hidden="true"></li>
+            <li class="ticker__word">Moca</li>
+            <li class="ticker__bean" aria-hidden="true"></li>
+            <li class="ticker__word">Latte</li>
+            <li class="ticker__bean" aria-hidden="true"></li>
+            <li class="ticker__word">Americano</li>
+            <li class="ticker__bean" aria-hidden="true"></li>
+          </ul>
+          <ul class="ticker__list ticker__list--clone" aria-hidden="true">
+            <li class="ticker__bean"></li>
+            <li class="ticker__word">Cappuccino</li>
+            <li class="ticker__bean"></li>
+            <li class="ticker__word">Expresso</li>
+            <li class="ticker__bean"></li>
+            <li class="ticker__word">Moca</li>
+            <li class="ticker__bean"></li>
+            <li class="ticker__word">Latte</li>
+            <li class="ticker__bean"></li>
+            <li class="ticker__word">Americano</li>
+            <li class="ticker__bean"></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="provide" id="about" aria-labelledby="provide-title">
+      <div class="container">
+        <header class="provide__head">
+          <h2 class="title title--center" id="provide-title">
+            <span class="title__top1">We Provide</span>
+            <span class="title__bottom1">Quality coffee to deliver</span>
+          </h2>
+          <p class="provide__text">Boost your productivity and build your mood with a short break in the most comfortable place. Boost your productivity and build your mood with a short.</p>
+        </header>
+
+        <ul class="provide__list" data-slider-track>
+          <li class="provide__item">
+            <img class="provide__img" src="assets/img/menu-1.webp" width="350" height="429" loading="lazy" alt="Cup of coffee next to a burlap sack of roasted beans">
+          </li>
+          <li class="provide__item provide__item--featured">
+            <img class="provide__img" src="assets/img/menu-2.webp" width="423" height="567" loading="lazy" alt="Coffee cup surrounded by flying roasted beans">
+          </li>
+          <li class="provide__item">
+            <img class="provide__img" src="assets/img/menu-3.webp" width="350" height="429" loading="lazy" alt="Roasted coffee beans spilling from a wooden bowl">
+          </li>
+        </ul>
+
+        <div class="dots provide__dots" role="group" aria-label="Gallery position">
+          <button class="dots__dot" type="button" aria-label="Show photo 1"></button>
+          <button class="dots__dot is-active" type="button" aria-label="Show photo 2" aria-current="true"></button>
+          <button class="dots__dot" type="button" aria-label="Show photo 3"></button>
+        </div>
+      </div>
+    </section>
+    <div class="ticker">
+      <div class="ticker__viewport">
+        <div class="ticker__track">
+          <ul class="ticker__list" aria-label="Coffee types">
+            <li class="ticker__bean" aria-hidden="true"></li>
+            <li class="ticker__word">Cappuccino</li>
+            <li class="ticker__bean" aria-hidden="true"></li>
+            <li class="ticker__word">Expresso</li>
+            <li class="ticker__bean" aria-hidden="true"></li>
+            <li class="ticker__word">Moca</li>
+            <li class="ticker__bean" aria-hidden="true"></li>
+            <li class="ticker__word">Latte</li>
+            <li class="ticker__bean" aria-hidden="true"></li>
+            <li class="ticker__word">Americano</li>
+            <li class="ticker__bean" aria-hidden="true"></li>
+          </ul>
+          <ul class="ticker__list ticker__list--clone" aria-hidden="true">
+            <li class="ticker__bean"></li>
+            <li class="ticker__word">Cappuccino</li>
+            <li class="ticker__bean"></li>
+            <li class="ticker__word">Expresso</li>
+            <li class="ticker__bean"></li>
+            <li class="ticker__word">Moca</li>
+            <li class="ticker__bean"></li>
+            <li class="ticker__word">Latte</li>
+            <li class="ticker__bean"></li>
+            <li class="ticker__word">Americano</li>
+            <li class="ticker__bean"></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <section class="coffee" id="menu" aria-labelledby="coffee-title">
+      <img class="coffee__beans" src="assets/img/beans-pile.webp" width="668" height="376" loading="lazy" alt="">
+      <div class="container">
+        <header class="coffee__head">
+          <div>
+            <h2 class="title title--tight" id="coffee-title">
+              <span class="title__top2">The Coffee</span>
+              <span class="title__bottom2">We work with</span>
+            </h2>
+            <p class="coffee__text">Boost your productivity and build your mood with a short break in the most comfortable place.</p>
+          </div>
+          <a class="btn btn--outline btn--sm coffee__all" href="404.html">See All</a>
+        </header>
+
+        <ul class="coffee__list">
+          <li>
+            <article class="product-card">
+              <div class="product-card__media">
+                <img class="product-card__img" src="assets/img/coffee-1.webp" width="326" height="241" loading="lazy" alt="Latte art cappuccino seen from above">
+                <p class="product-card__rating"><span class="visually-hidden">Rating </span>4.9 <img src="assets/icons/star.svg" width="16" height="16" alt=""></p>
+              </div>
+              <div class="product-card__head">
+                <h3 class="product-card__name">Cappuccino</h3>
+                <p class="product-card__price">23k</p>
+              </div>
+              <p class="product-card__desc">Boost your productivity and build your mood with a short .</p>
+              <div class="product-card__footer">
+                <ul class="product-card__tags">
+                  <li><button class="tag" type="button">Hot</button></li>
+                  <li><button class="tag" type="button">Cold</button></li>
+                </ul>
+                <a class="product-card__cart" href="404.html" aria-label="Add Cappuccino to cart"><img src="assets/icons/cart.svg" width="24" height="24" alt=""></a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="product-card">
+              <div class="product-card__media">
+                <img class="product-card__img" src="assets/img/coffee-2.webp" width="326" height="241" loading="lazy" alt="Steaming cup of coffee on a dark background">
+                <p class="product-card__rating"><span class="visually-hidden">Rating </span>4.9 <img src="assets/icons/star.svg" width="16" height="16" alt=""></p>
+              </div>
+              <div class="product-card__head">
+                <h3 class="product-card__name">Cappuccino</h3>
+                <p class="product-card__price">23k</p>
+              </div>
+              <p class="product-card__desc">Boost your productivity and build your mood with a short .</p>
+              <div class="product-card__footer">
+                <ul class="product-card__tags">
+                  <li><button class="tag" type="button">Hot</button></li>
+                  <li><button class="tag" type="button">Cold</button></li>
+                </ul>
+                <a class="product-card__cart" href="404.html" aria-label="Add Cappuccino to cart"><img src="assets/icons/cart.svg" width="24" height="24" alt=""></a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="product-card">
+              <div class="product-card__media">
+                <img class="product-card__img" src="assets/img/coffee-3.webp" width="326" height="241" loading="lazy" alt="Cup of hot chocolate with chocolate bars">
+                <p class="product-card__rating"><span class="visually-hidden">Rating </span>4.9 <img src="assets/icons/star.svg" width="16" height="16" alt=""></p>
+              </div>
+              <div class="product-card__head">
+                <h3 class="product-card__name">Cappuccino</h3>
+                <p class="product-card__price">23k</p>
+              </div>
+              <p class="product-card__desc">Boost your productivity and build your mood with a short .</p>
+              <div class="product-card__footer">
+                <ul class="product-card__tags">
+                  <li><button class="tag" type="button">Hot</button></li>
+                  <li><button class="tag" type="button">Cold</button></li>
+                </ul>
+                <a class="product-card__cart" href="404.html" aria-label="Add Cappuccino to cart"><img src="assets/icons/cart.svg" width="24" height="24" alt=""></a>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="special" id="specials" aria-labelledby="special-title">
+      <img class="special__bg" src="assets/img/special.webp" width="2880" height="1661" loading="lazy" alt="">
+      <p class="special__script">Today's Special</p>
+      <h2 class="special__title" id="special-title">Coffee Shop</h2>
+      <a class="btn btn--primary btn--lg special__btn" href="404.html">Order</a>
+      <div class="badge">
+        <img class="badge__img" src="assets/icons/discount.svg" width="165" height="163" alt="50% Discount">
+      </div>
+    </section>
+    <section class="testimonials" id="reviews" aria-labelledby="reviews-title">
+      <img class="testimonials__cup" src="assets/img/beans-cup.webp" width="541" height="549" loading="lazy" alt="">
+      <div class="container">
+        <header class="testimonials__head">
+          <h2 class="title" id="reviews-title">
+            <span class="title__top3">What</span>
+            <span class="title__bottom3">Our customers say</span>
+          </h2>
+        </header>
+
+        <div class="testimonials__body">
+          <figure class="review-card">
+            <div class="review-card__photo">
+              <img class="review-card__img" src="assets/img/customer.webp" width="626" height="417" loading="lazy" alt="Marzana Payel enjoying a cup of coffee in a cafe">
+            </div>
+            <figcaption>
+              <p class="review-card__name">Marzana Payel</p>
+              <p class="review-card__role">UI UX Designer</p>
+            </figcaption>
+          </figure>
+
+          <div class="quote" role="group" aria-roledescription="carousel" aria-label="Customer reviews">
+            <blockquote class="quote__slide" id="review-1">
+              <p class="quote__text">The best cappuccino in town. Warm light, friendly baristas and a quiet corner where I can finish my design work with a perfect cup in hand.</p>
+            </blockquote>
+            <blockquote class="quote__slide is-active" id="review-2">
+              <p class="quote__text">Boost your productivity and build your mood with a short break in the most comfortable place. Boost your productivity and build your mood with a short.</p>
+            </blockquote>
+            <blockquote class="quote__slide" id="review-3">
+              <p class="quote__text">I come here every morning before work. The beans are always fresh, the espresso is bold and the short break really lifts my mood for the whole day.</p>
+            </blockquote>
+            <div class="quote__mark" aria-hidden="true"></div>
+            <div class="dots quote__dots" role="group" aria-label="Choose review">
+              <button class="dots__dot" type="button" aria-controls="review-1" aria-label="Review 1"></button>
+              <button class="dots__dot is-active" type="button" aria-current="true" aria-controls="review-2" aria-label="Review 2"></button>
+              <button class="dots__dot" type="button" aria-controls="review-3" aria-label="Review 3"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="footer__banner">
+      <div class="ticker">
+        <div class="ticker__viewport">
+          <div class="ticker__track">
+            <ul class="ticker__list" aria-label="Coffee types">
+              <li class="ticker__bean" aria-hidden="true"></li>
+              <li class="ticker__word">Cappuccino</li>
+              <li class="ticker__bean" aria-hidden="true"></li>
+              <li class="ticker__word">Expresso</li>
+              <li class="ticker__bean" aria-hidden="true"></li>
+              <li class="ticker__word">Moca</li>
+              <li class="ticker__bean" aria-hidden="true"></li>
+              <li class="ticker__word">Latte</li>
+              <li class="ticker__bean" aria-hidden="true"></li>
+              <li class="ticker__word">Americano</li>
+              <li class="ticker__bean" aria-hidden="true"></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="since">
+        <p class="since__label">Since</p>
+        <p class="since__year">1945</p>
+        <span class="since__bean" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <div class="footer__main">
+      <img class="footer__bg" src="assets/img/footer-bg.webp" width="626" height="358" loading="lazy" alt="">
+      <div class="container">
+        <h2 class="footer__quote">You can't buy happiness, but you can buy coffee, and that's pretty close.</h2>
+
+        <div class="subscribe">
+          <form class="subscribe__form" action="#" novalidate>
+            <label class="subscribe__label" for="subscribe-email">Email</label>
+            <input class="subscribe__input" id="subscribe-email" type="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+            <button class="subscribe__btn" type="submit" aria-label="Subscribe">
+              <img src="assets/icons/arrow-right.svg" width="32" height="32" alt="">
+            </button>
+          </form>
+          <p class="subscribe__msg" role="status" aria-live="polite" hidden></p>
+        </div>
+
+        <div class="info">
+          <div class="info__col info__col--time">
+            <img class="info__icon" src="assets/icons/clock.svg" width="66" height="66" alt="">
+            <div>
+              <p class="info__title">Our Opening Time</p>
+              <p class="info__text">Everyday : 11.30am-7pm</p>
+            </div>
+          </div>
+
+          <div class="info__col info__col--social">
+            <ul class="social" aria-label="Social networks">
+              <li><a class="social__link" href="404.html" aria-label="Facebook"><img src="assets/icons/social-facebook.svg" width="11" height="18" alt=""></a></li>
+              <li><a class="social__link" href="404.html" aria-label="Instagram"><img src="assets/icons/social-instagram.svg" width="17" height="17" alt=""></a></li>
+              <li><a class="social__link" href="404.html" aria-label="LinkedIn"><img src="assets/icons/social-linkedin.svg" width="19" height="18" alt=""></a></li>
+              <li><a class="social__link" href="404.html" aria-label="Twitter"><img src="assets/icons/social-twitter.svg" width="20" height="17" alt=""></a></li>
+            </ul>
+          </div>
+
+          <div class="info__col info__col--address">
+            <img class="info__icon" src="assets/icons/compass.svg" width="66" height="66" alt="">
+            <address class="info__text info__address">
+              House numer,Street number,<br>Road numer,City name,Country
+            </address>
+          </div>
+        </div>
+
+        <p class="footer__copy">© Copyright 2021, All Rights Reserved by Coffee Time</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

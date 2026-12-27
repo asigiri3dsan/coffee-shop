@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Page Not Found | Coffee Shop</title>
+  <meta name="description" content="This page does not exist. Go back to Coffee Shop home.">
+  <meta name="theme-color" content="#240c03">
+  <link rel="icon" href="assets/icons/bean.svg" type="image/svg+xml">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="css/main.css">
+  <style>
+    .error-page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background-color: #240c03;
+      color: #ffffff;
+    }
+
+    .error-page__header {
+      padding-top: 20px;
+    }
+
+    .error-page__main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 0 80px;
+      text-align: center;
+    }
+
+    .error-page__code {
+      font-family: 'Butler', serif;
+      font-weight: 900;
+      font-size: clamp(72px, 22vw, 160px);
+      line-height: 1;
+      color: #e19517;
+    }
+
+    .error-page__title {
+      margin-top: 16px;
+      font-family: 'Butler', serif;
+      font-weight: 700;
+      font-size: clamp(24px, 6vw, 40px);
+      line-height: 1.2;
+    }
+
+    .error-page__text {
+      max-width: 28em;
+      margin: 16px auto 0;
+      font-family: 'Butler', serif;
+      font-size: clamp(15px, 3.5vw, 18px);
+      line-height: 1.5;
+      color: #f9fafb;
+      opacity: 0.9;
+    }
+
+    .error-page__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 36px;
+    }
+
+    .error-page__bean {
+      width: 48px;
+      height: 24px;
+      margin: 28px auto 0;
+      background: url('assets/icons/bean.svg') center / contain no-repeat;
+      opacity: 0.85;
+      filter: brightness(0) invert(1);
+    }
+
+    @media (max-width: 360px) {
+      .error-page__header {
+        padding-top: 12px;
+      }
+
+      .error-page__main {
+        padding: 32px 0 56px;
+      }
+
+      .error-page__actions {
+        flex-direction: column;
+        align-items: stretch;
+        margin-top: 28px;
+      }
+
+      .error-page__actions .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="error-page">
+    <header class="header error-page__header">
+      <div class="container header__inner">
+        <a class="logo" href="index.html" aria-label="Coffee Shop — home">Coffee Shop</a>
+      </div>
+    </header>
+
+    <main class="error-page__main">
+      <div class="container">
+        <p class="error-page__code" aria-hidden="true">404</p>
+        <h1 class="error-page__title">Page not found</h1>
+        <p class="error-page__text">
+          This link doesn’t lead anywhere yet. The page you’re looking for may have been moved,
+          or this button is not connected to a real destination.
+        </p>
+        <div class="error-page__bean" aria-hidden="true"></div>
+        <div class="error-page__actions">
+          <a class="btn btn--primary btn--lg" href="index.html">Back to home</a>
+          <a class="btn btn--outline btn--lg" href="index.html#menu">See menu</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

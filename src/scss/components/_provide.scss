@@ -1,0 +1,101 @@
+@use '../abstracts' as *;
+
+.provide {
+  position: relative;
+  overflow: hidden;
+  padding-top: fluid(56px, 124px);
+  padding-bottom: fluid(40px, 70px);
+  background-color: $color-white;
+
+  &__head {
+    position: relative;
+    z-index: 1;
+  }
+
+  &__text {
+    max-width: 606px;
+    margin: 24px auto 0;
+    font-size: 16.4px;
+    line-height: 25px;
+    font-family: 'Butler', serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #374151;
+
+    @include mq(xxs) {
+      margin-top: 14px;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: 350fr 423fr 350fr;
+    gap: 24px;
+    align-items: center;
+    margin-top: 42px;
+
+    @include mq(md) {
+      grid-template-columns: 1fr;
+      gap: 16px;
+      max-width: 420px;
+      margin-inline: auto;
+    }
+
+    @include mq(xxs) {
+      gap: 12px;
+      margin-top: 24px;
+      max-width: none;
+    }
+  }
+
+  &__item {
+    overflow: hidden;
+    aspect-ratio: 350 / 429;
+    border-radius: $radius-lg;
+
+    &--featured {
+      aspect-ratio: 423 / 567;
+    }
+
+    @include mq(md) {
+      width: 100%;
+
+      &--featured {
+        aspect-ratio: 350 / 429;
+      }
+    }
+
+    @include mq(xxs) {
+      border-radius: 16px;
+    }
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__dots {
+    margin-top: 47px;
+
+    @include mq(md) {
+      display: none;
+    }
+  }
+}
+
+@include mq(md) {
+  .provide {
+    padding-top: 150px;
+  }
+}
+
+@include mq(xxs) {
+  .provide {
+    padding-top: 80px;
+    padding-bottom: 32px;
+  }
+}

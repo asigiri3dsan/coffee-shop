@@ -1,0 +1,26 @@
+@use '../abstracts' as *;
+
+.badge {
+  position: absolute;
+  top: 11px;
+  right: 192px;
+  width: 165.4px;
+  height: auto;
+  aspect-ratio: 165.418 / 163.363;
+  pointer-events: none;
+
+  &__img {
+    width: 100%;
+    height: 100%;
+  }
+
+  @include mq(xl) {
+    right: fluid(24px, 192px, 768px, 1280px);
+  }
+
+  @include mq(md) {
+    top: 16px;
+    right: 16px;
+    width: fluid(84px, 120px, 375px, 768px);
+  }
+}

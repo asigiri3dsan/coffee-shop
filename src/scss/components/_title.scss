@@ -1,0 +1,85 @@
+@use '../abstracts' as *;
+
+.title {
+  font-weight: 700;
+  line-height: 1;
+  color: $color-bg-dark;
+
+  &__top1 {
+    display: block;
+    font-family: 'Butler', serif;
+    font-weight: 800;
+    font-size: fluid(44px, 96px);
+    transform: translate(-12px, 3px);
+  }
+
+  &__bottom1 {
+    transform: translateY(3px);
+    display: block;
+    margin-top: 2px;
+    font-weight: 800;
+    font-family: 'Butler', serif;
+    font-size: fluid(26px, 64px);
+    line-height: 1.2;
+  }
+
+  &__top2 {
+    display: block;
+    font-family: 'Butler', serif;
+    font-weight: 800;
+    font-size: fluid(44px, 96px);
+    transform: translateY(5px);
+  }
+
+  &__bottom2 {
+    transform: translateY(5px);
+    display: block;
+    margin-top: 2px;
+    font-weight: 800;
+    font-family: 'Butler', serif;
+    font-size: fluid(26px, 64px);
+    line-height: 1.2;
+  }
+
+  &__top3 {
+    display: block;
+    font-family: 'Butler', serif;
+    font-weight: 800;
+    font-size: fluid(44px, 96px);
+    transform: translateY(8px);
+  }
+
+  &__bottom3 {
+    transform: translateY(8px);
+    display: block;
+    margin-top: 2px;
+    font-weight: 800;
+    font-family: 'Butler', serif;
+    font-size: fluid(26px, 64px);
+    line-height: 1.2;
+  }
+
+  &--tight &__bottom {
+    margin-top: 0;
+  }
+
+  &--center {
+    text-align: center;
+  }
+
+  @include mq(xxs) {
+    &__top1,
+    &__top2,
+    &__top3 {
+      font-size: clamp(30px, 10vw, 40px);
+      transform: none;
+    }
+
+    &__bottom1,
+    &__bottom2,
+    &__bottom3 {
+      font-size: clamp(18px, 6vw, 26px);
+      transform: none;
+    }
+  }
+}

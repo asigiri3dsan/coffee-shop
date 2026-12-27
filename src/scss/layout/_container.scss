@@ -1,0 +1,16 @@
+@use '../abstracts' as *;
+
+.container {
+  width: min(100% - 2 * var(--gutter), #{$container-width});
+  margin-inline: auto;
+}
+
+:root {
+  --gutter: #{fluid(16px, 24px)};
+}
+
+@include mq(xxs) {
+  :root {
+    --gutter: 12px;
+  }
+}

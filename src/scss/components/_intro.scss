@@ -1,0 +1,47 @@
+@use '../abstracts' as *;
+
+.intro {
+  position: relative;
+  background-color: $color-bg-dark;
+
+  &__top {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 830px;
+    isolation: isolate;
+  }
+
+  &__bg {
+    position: absolute;
+    inset: 0 0 1px 0;
+    z-index: -1;
+    overflow: hidden;
+    border-radius: $radius-lg;
+    -webkit-mask-image: linear-gradient(106.7deg, transparent 0%, #000 50.82%, transparent 100%);
+    mask-image: linear-gradient(106.7deg, transparent 0%, #000 50.82%, transparent 100%);
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  @include mq(lg) {
+    &__top {
+      min-height: 0;
+    }
+
+    &__bg {
+      border-radius: 16px;
+    }
+  }
+
+  @include mq(xxs) {
+    &__bg {
+      border-radius: 12px;
+    }
+  }
+}

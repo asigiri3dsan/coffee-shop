@@ -1,0 +1,42 @@
+@use '../abstracts' as *;
+
+.burger {
+  position: relative;
+  z-index: 30;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 40px;
+  height: 40px;
+  padding: 0 8px;
+  margin-left: 16px;
+  border-radius: $radius-sm;
+  @include focus-ring;
+
+  &__line {
+    display: block;
+    height: 2px;
+    background-color: $color-white;
+    border-radius: 2px;
+    transition: transform $transition, opacity $transition;
+  }
+
+  &.is-active {
+    .burger__line:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+    }
+
+    .burger__line:nth-child(2) {
+      opacity: 0;
+    }
+
+    .burger__line:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+    }
+  }
+
+  @include mq(lg) {
+    display: flex;
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "coffee-shop",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:css": "sass --no-source-map src/scss/main.scss css/main.css && postcss css/main.css --use autoprefixer --no-map -r && sass --no-source-map --style=compressed css/main.css css/main.min.css",
+    "build:js": "node -e \"require('fs').copyFileSync('src/js/main.js','js/main.js')\"",
+    "build": "npm run build:css && npm run build:js"
+  },
+  "browserslist": ["> 0.5%", "last 2 versions", "Firefox ESR", "Safari >= 14.1", "iOS >= 14.5", "not dead"],
+  "devDependencies": {
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "postcss-cli": "^11.0.0",
+    "sass": "^1.80.0"
+  }
+}

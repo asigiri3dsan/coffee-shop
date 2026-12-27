@@ -1,0 +1,29 @@
+@use '../abstracts' as *;
+
+.social {
+  display: flex;
+  gap: 25px;
+
+  &__link {
+    display: grid;
+    place-items: center;
+    width: 39px;
+    height: 39px;
+    border: 1px solid $color-line;
+    border-radius: 50%;
+    transition: background-color $transition, border-color $transition, transform $transition;
+    @include focus-ring;
+
+    img {
+      width: auto;
+      height: auto;
+      max-width: none;
+    }
+
+    @include hover {
+      background-color: rgba($color-accent, 0.25);
+      border-color: $color-accent;
+      transform: translateY(-2px);
+    }
+  }
+}

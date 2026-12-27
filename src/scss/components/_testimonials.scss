@@ -1,0 +1,55 @@
+@use '../abstracts' as *;
+
+.testimonials {
+  position: relative;
+  overflow: hidden;
+  padding-top: fluid(48px, 121px);
+  background-color: $color-white;
+
+  @include mq(md) {
+    padding-top: 190px;
+  }
+
+  @include mq(xxs) {
+    padding-top: 100px;
+  }
+
+  &__cup {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: fluid(140px, 423px);
+    height: auto;
+    pointer-events: none;
+
+    @include mq(md) {
+      width: 160px;
+      opacity: 0.9;
+    }
+
+    @include mq(xxs) {
+      width: 110px;
+      opacity: 0.75;
+    }
+  }
+
+  &__head {
+    position: relative;
+    z-index: 1;
+  }
+
+  &__body {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 55px;
+
+    @include mq(md) {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    @include mq(xxs) {
+      margin-top: 28px;
+    }
+  }
+}

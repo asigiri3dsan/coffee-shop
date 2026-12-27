@@ -1,0 +1,30 @@
+$color-bg-dark: #240c03;
+$color-accent: #e19517;
+$color-white: #ffffff;
+$color-text-light: #f9fafb;
+$color-cream: #f6dfb9;
+$color-quote-mark: #5d3509;
+$color-role: #452012;
+$color-muted: #6b7280;
+$color-line: rgba($color-accent, 0.3);
+
+$font-display: 'Bodoni Moda', 'Playfair Display', 'Times New Roman', serif;
+$font-sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+$font-script: 'Arizonia', 'Brush Script MT', cursive;
+
+$design-width: 1440px;
+$mobile-width: 375px;
+$container-width: 1170px;
+
+$breakpoints: (
+  'xl': 1280px,
+  'lg': 1024px,
+  'md': 768px,
+  'sm': 576px,
+  'xs': 400px,
+  'xxs': 360px,
+);
+
+$radius-sm: 8px;
+$radius-lg: 24px;
+$transition: 0.25s ease;

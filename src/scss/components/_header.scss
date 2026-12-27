@@ -1,0 +1,58 @@
+@use '../abstracts' as *;
+
+.header {
+  position: relative;
+  z-index: 10;
+  padding-top: 20px;
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+  }
+
+  &__actions {
+    display: flex;
+    gap: 16px;
+    margin-left: auto;
+    transform: translateX(14px);
+  }
+
+  @include mq(md) {
+    padding-top: 16px;
+
+    &__actions .btn--outline {
+      display: none;
+    }
+
+    &__actions {
+      transform: none;
+      gap: 8px;
+    }
+  }
+
+  @include mq(sm) {
+    &__actions {
+      .btn {
+        padding-inline: 16px;
+        font-size: 14px;
+      }
+    }
+  }
+
+  @include mq(xxs) {
+    padding-top: 12px;
+
+    &__inner {
+      gap: 8px;
+    }
+
+    &__actions {
+      display: none;
+    }
+
+    .burger {
+      margin-left: auto;
+    }
+  }
+}

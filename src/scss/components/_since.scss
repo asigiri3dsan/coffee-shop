@@ -1,0 +1,96 @@
+@use '../abstracts' as *;
+
+.since {
+  position: absolute;
+  top: -77px;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 155.56px;
+  height: 214.37px;
+  padding-top: 24px;
+  border-radius: 77.78px;
+  background-color: $color-accent;
+  color: $color-white;
+  text-align: center;
+  transform: translateX(-50%);
+  z-index: 2;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: inherit;
+    border: 4px dashed $color-bg-dark;
+  }
+
+  &__label {
+    position: relative;
+    font-size: 36.5px;
+    line-height: 1.25;
+  }
+
+  &__year {
+    position: relative;
+    margin-top: 8px;
+    font-size: 65px;
+    line-height: 1;
+  }
+
+  &__bean {
+    position: relative;
+    width: 62px;
+    height: 31px;
+    margin-top: 14px;
+    background: url('../assets/icons/bean.svg') center / contain no-repeat;
+  }
+
+  @include mq(md) {
+    top: -48px;
+    width: 104px;
+    height: 144px;
+    padding-top: 10px;
+
+    &__label {
+      font-size: 24px;
+    }
+
+    &__year {
+      margin-top: 4px;
+      font-size: 40px;
+    }
+
+    &__bean {
+      width: 40px;
+      height: 20px;
+      margin-top: 8px;
+    }
+  }
+
+  @include mq(xxs) {
+    top: -36px;
+    width: 84px;
+    height: 116px;
+    padding-top: 8px;
+    border-radius: 42px;
+
+    &::before {
+      border-width: 3px;
+    }
+
+    &__label {
+      font-size: 18px;
+    }
+
+    &__year {
+      font-size: 32px;
+    }
+
+    &__bean {
+      width: 32px;
+      height: 16px;
+      margin-top: 6px;
+    }
+  }
+}

@@ -1,0 +1,16 @@
+@use 'sass:math';
+@use 'variables' as *;
+
+@function strip-unit($value) {
+  @return math.div($value, ($value * 0 + 1));
+}
+
+@function rem($px) {
+  @return math.div(strip-unit($px), 16) * 1rem;
+}
+
+@function fluid($min, $max, $min-vw: $mobile-width, $max-vw: $design-width) {
+  $slope: math.div(strip-unit($max) - strip-unit($min), strip-unit($max-vw) - strip-unit($min-vw));
+  $base: strip-unit($min) - $slope * strip-unit($min-vw);
+  @return clamp(#{$min}, calc(#{$base * 1px} + #{$slope * 100}vw), #{$max});
+}

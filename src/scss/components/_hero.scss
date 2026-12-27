@@ -1,0 +1,69 @@
+@use '../abstracts' as *;
+
+.hero {
+  flex: 1;
+  padding-top: 129px;
+  padding-bottom: 80px;
+
+  &__title {
+    max-width: 8em;
+    font-family: 'Butler', serif;
+    font-size: fluid(44px, 128px);
+    font-weight: 700;
+    line-height: 120%;
+    color: $color-white;
+  }
+
+  &__text {
+    max-width: 607px;
+    margin-top: 7px;
+    font-family: 'Butler', serif;
+    font-size: fluid(15px, 18px);
+    line-height: 25px;
+    color: $color-text-light;
+  }
+
+  &__btn {
+    margin-top: 57px;
+  }
+
+  @include mq(lg) {
+    padding-top: fluid(72px, 107px, 768px, 1024px);
+    padding-bottom: 64px;
+  }
+
+  @include mq(md) {
+    padding-top: 64px;
+    padding-bottom: 56px;
+
+    &__text {
+      margin-top: 20px;
+    }
+
+    &__btn {
+      margin-top: 32px;
+    }
+  }
+
+  @include mq(xxs) {
+    padding-top: 48px;
+    padding-bottom: 40px;
+
+    &__title {
+      max-width: none;
+      font-size: clamp(32px, 11vw, 40px);
+    }
+
+    &__text {
+      margin-top: 12px;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    &__btn {
+      margin-top: 24px;
+      width: 100%;
+      max-width: 280px;
+    }
+  }
+}

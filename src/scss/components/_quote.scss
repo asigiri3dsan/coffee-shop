@@ -1,0 +1,94 @@
+@use '../abstracts' as *;
+
+.quote {
+  position: relative;
+  flex: 1;
+  min-height: 266px;
+  margin-top: 79px;
+  padding: 48px 56px 0;
+  border-radius: 0 $radius-lg $radius-lg 0;
+  background-color: $color-bg-dark;
+  color: $color-white;
+
+  &__slide {
+    display: none;
+
+    &.is-active {
+      display: block;
+      animation: quote-fade 0.45s ease;
+    }
+  }
+
+  &__text {
+    font-size: fluid(16px, 24px);
+    font-family: 'Butler', serif;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+
+  &__dots {
+    position: absolute;
+    left: 50%;
+    bottom: 55px;
+    transform: translateX(-50%);
+  }
+
+  &__mark {
+    position: absolute;
+    right: 63px;
+    bottom: 65px;
+    width: 73.34px;
+    height: 58.67px;
+    background: url('../assets/icons/quote.svg') center / contain no-repeat;
+    pointer-events: none;
+  }
+
+  @include mq(md) {
+    margin-top: -48px;
+    padding: 72px 24px 88px;
+    border-radius: $radius-lg;
+
+    &__text {
+      line-height: 1.6;
+    }
+
+    &__dots {
+      bottom: 32px;
+    }
+
+    &__mark {
+      right: 24px;
+      bottom: 24px;
+      width: 44px;
+      height: 35px;
+    }
+  }
+
+  @include mq(xxs) {
+    min-height: 0;
+    padding: 72px 16px 72px;
+
+    &__text {
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    &__mark {
+      right: 12px;
+      bottom: 16px;
+      width: 36px;
+      height: 28px;
+    }
+
+    &__dots {
+      bottom: 20px;
+    }
+  }
+}
+
+@keyframes quote-fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
